@@ -1,0 +1,25 @@
+#demo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    width: 200px;
+    padding: 20px;
+    border: 2px solid #222;
+    border-radius: 10px;
+    background-color: rgb(40, 129, 219);
+    box-sizing: border-box;
+}
+
+.card h2{
+    margin: 0 0 10px;
+}
+
+.card p{
+    margin: 0;
+    color: #0f0701;
+    font-weight: bold;
+}
